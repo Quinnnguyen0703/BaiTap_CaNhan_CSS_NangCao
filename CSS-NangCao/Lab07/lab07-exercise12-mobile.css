@@ -21,23 +21,25 @@ header {
    padding: 0.5em;
 }
 
-main {
-   width: 90%;
-   margin-left: auto;
-   margin-right: auto;
-}
+main	{	
+width:	100%;	
+margin-left:	auto;	
+margin-right:	auto;	
+}	
+nav	{	
+color:	white;	
+background-color:	#A9A9A9;	
+padding:	0.5em;			
+width:	100%;	
+/*	be	sure	to	delete	the	float	as	well	*/	
+}	
+div#main	{	
+padding:	0.5em;	
+margin-left:	0;	
+}	
 
-nav {
-  color: white;
-  background-color: #A9A9A9;
-  padding: 0.5em;  
-  width: 10em;
-  float: left; 
-}
-
-div#main {
-    padding: 0.5em;
-    margin-left: 12em;
+figure	img	{	
+max-width:	100%;	
 }
 
 footer {
@@ -52,4 +54,10 @@ footer {
    margin: 3px 3px 10px 3px;
    padding: 5px;
 }   
+
+nav	ul					{	display:	none;	}	
+nav	select	{		
+display:	inline-block;		
+width:	90%;	
+}
 

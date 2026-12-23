@@ -21,28 +21,33 @@ header {
    padding: 0.5em;
 }
 
-div#container {
-
+div#container	{	
+position:	relative;		
 }
-
-nav {
-  color: white;
-  background-color: #A9A9A9;
-  padding: 0.5em;  
-
-}
-
-div#main {
-    padding: 0.5em;
-
-}
-
-aside {
-  color: white;
-  background-color: #D3C6BA;
-  padding: 0.5em;  
-
-}
+nav	{	
+		color:	white;	
+		background-color:	#A9A9A9;	
+		padding:	0.5em;			
+		width:	10em;	
+		position:	absolute;	
+		left:	0;	
+		top:	0;		
+}	
+	
+aside	{	
+		color:	white;	
+		background-color:	#D3C6BA;	
+		padding:	0.5em;			
+		width:	10em;		
+		position:	absolute;	
+		right:	0;	
+		top:	0;		
+}	
+div#main	{	
+				padding:	0.5em;	
+				margin-left:	12em;	
+				margin-right:	12em;	
+}	
 
 footer {
   color: white;
