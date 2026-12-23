@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trang portfolio Lab 07 Advanced CSS - Layout">
+  <title>Portfolio Lab 07 | Advanced CSS</title>
+  <link rel="stylesheet" href="CSS-NangCao/style.css">
+</head>
+<body>
+  <header class="hero" id="top">
+    <nav class="nav container" aria-label="Điều hướng chính">
+      <a class="brand" href="#top">Lab<span>07</span></a>
+      <div class="nav-links">
+        <a href="#intro">Giới thiệu</a>
+        <a href="#exercises">Bài tập</a>
+        <a href="#skills">Kiến thức</a>
+        <a href="#review">Tự đánh giá</a>
+      </div>
+    </nav>
+
+    <div class="hero-content container">
+      <div class="profile">
+        <img src="CSS-NangCao/images/Profile.png" alt="Ảnh đại diện của Nguyễn Thị Kim Nguyên" class="avatar">
+        <div class="profile-details">
+          <p class="eyebrow">Portfolio • Lab 07</p>
+          <h1>Nguyễn Thị Kim Nguyên</h1>
+          <p class="student-id">MSSV: 89252020056</p>
+          <p>Lớp học phần: Phát triển ứng dụng TMĐT - 26C3INF50902701</p>
+          <a class="github-link" href="#" aria-disabled="true">GitHub cá nhân ↗</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section intro" id="intro">
+      <div class="container intro-grid">
+        <div>
+          <p class="eyebrow">Giới thiệu</p>
+          <h2>Advanced CSS - Layout</h2>
+        </div>
+        <p class="intro-text">
+          Mục tiêu của Lab 07 là hệ thống hóa các kỹ thuật dựng layout và tương tác trong giao diện web. CSS nâng cao giúp tôi kiểm soát document flow, định vị và thứ tự lớp; xây dựng bố cục linh hoạt theo thiết bị; đồng thời tạo chuyển động, hiệu ứng và trạng thái tương tác mượt mà. Những kiến thức này là nền tảng để phát triển website responsive, dễ sử dụng và giàu trải nghiệm thị giác.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="exercises">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Thực hành</p>
+            <h2>19 Exercises</h2>
+          </div>
+          <p>Chọn một bài để xem kết quả trực tiếp.</p>
+        </div>
+
+        <div class="exercise-groups">
+          <section class="exercise-group">
+            <div class="group-heading">
+              <span>Nhóm 1</span>
+              <h3>Document flow, positioning, z-index</h3>
+              <small>Bài 7.1 - 7.4</small>
+            </div>
+            <div class="exercise-grid">
+              <a class="exercise-card" href="CSS-NangCao/Lab07/lab07-exercise01.html"><strong>7.1</strong><span>Document flow</span><b>01 ↗</b></a>
+              <a class="exercise-card" href="CSS-NangCao/Lab07/lab07-exercise02.html"><strong>7.2</strong><span>Positioning</span><b>02 ↗</b></a>
+              <a class="exercise-card" href="CSS-NangCao/Lab07/lab07-exercise03.html"><strong>7.3</strong><span>Định vị nâng cao</span><b>03 ↗</b></a>
+              <a class="exercise-card" href="CSS-NangCao/Lab07/lab07-exercise04.html"><strong>7.4</strong><span>Z-index &amp; xếp lớp</span><b>04 ↗</b></a>
+            </div>
+          </section>
+
+          <section class="exercise-group">
+            <div class="group-heading">
+              <span>Nhóm 2</span>
+              <h3>Float, clear và positioning</h3>
+              <small>Bài 7.5 - 7.9</small>
+            </div>
+            <div class="exercise-grid">
+              <a class="exercise-card" href="CSS-NangCao/Lab07/lab07-exercise05.html"><strong>7.5</strong><span>Float cơ bản</span><b>05 ↗</b></a>
+              <a class="exercise-card" href="CSS-NangCao/Lab07/lab07-exercise06.html"><strong>7.6</strong><span>Clear</span><b>06 ↗</b></a>
+              <a class="exercise-card" href="CSS-NangCao/Lab07/lab07-exercise07.html"><strong>7.7</strong><span>Float &amp; layout</span><b>07 ↗</b></a>
+              <a class="exercise-card" href="CSS-NangCao/Lab07/lab07-exercise08.html"><strong>7.8</strong><span>Position nâng cao</span><b>08 ↗</b></a>
+              <a class="exercise-card" href="CSS-NangCao/Lab07/lab07-exercise09.html"><strong>7.9</strong><span>Ứng dụng positioning</span><b>09 ↗</b></a>
+            </div>
+          </section>
+
+          <section class="exercise-group">
+            <div class="group-heading">
+              <span>Nhóm 3</span>
+              <h3>Multi-column, responsive và viewport</h3>
+              <small>Bài 7.10 - 7.13</small>
+            </div>
+            <div class="exercise-grid">
+              <a class="exercise-card" href="CSS-NangCao/Lab07/lab07-exercise10.html"><strong>7.10</strong><span>Multi-column layout</span><b>10 ↗</b></a>
+              <a class="exercise-card" href="CSS-NangCao/Lab07/lab07-exercise11.html"><strong>7.11</strong><span>Responsive design</span><b>11 ↗</b></a>
+              <a class="exercise-card" href="CSS-NangCao/Lab07/lab07-exercise12.html"><strong>7.12</strong><span>Viewport</span><b>12 ↗</b></a>
+              <a class="exercise-card shared-card" href="CSS-NangCao/Lab07/lab07-exercise12.html"><strong>7.13</strong><span>Làm chung trên file 7.12</span><b>12 ↗</b></a>
+            </div>
+            <p class="note"><strong>Lưu ý:</strong> Bài 7.13 không có file riêng, nên được thực hiện chung trên file bài 7.12.</p>
+          </section>
+
+          <section class="exercise-group">
+            <div class="group-heading">
+              <span>Nhóm 4</span>
+              <h3>Transforms, transitions, filters và animations</h3>
+              <small>Bài 7.14 - 7.18</small>
+            </div>
+            <div class="exercise-grid">
+              <a class="exercise-card" href="CSS-NangCao/Lab07/lab07-exercise14.html"><strong>7.14</strong><span>Transforms</span><b>14 ↗</b></a>
+              <a class="exercise-card" href="CSS-NangCao/Lab07/lab07-exercise15.html"><strong>7.15</strong><span>Transitions</span><b>15 ↗</b></a>
+              <a class="exercise-card" href="CSS-NangCao/Lab07/lab07-exercise16.html"><strong>7.16</strong><span>Filters</span><b>16 ↗</b></a>
+              <a class="exercise-card" href="CSS-NangCao/Lab07/lab07-exercise17.html"><strong>7.17</strong><span>Animations</span><b>17 ↗</b></a>
+              <a class="exercise-card" href="CSS-NangCao/Lab07/lab07-exercise18.html"><strong>7.18</strong><span>Hiệu ứng tổng hợp</span><b>18 ↗</b></a>
+            </div>
+          </section>
+
+          <section class="exercise-group">
+            <div class="group-heading">
+              <span>Nhóm 5</span>
+              <h3>Bootstrap grid system</h3>
+              <small>Bài 7.19</small>
+            </div>
+            <div class="exercise-grid single">
+              <a class="exercise-card" href="CSS-NangCao/Lab07/lab07-exercise19.html"><strong>7.19</strong><span>Bootstrap Grid System</span><b>19 ↗</b></a>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Tổng hợp</p>
+            <h2>Kiến thức &amp; kỹ năng</h2>
+          </div>
+        </div>
+        <div class="skill-grid">
+          <article class="skill-card">
+            <span>01</span>
+            <h3>Flow, positioning &amp; z-index</h3>
+            <p>Thay đổi document flow, kiểm soát phần tử định vị và thứ tự xếp lớp giao diện.</p>
+          </article>
+          <article class="skill-card">
+            <span>02</span>
+            <h3>Float &amp; clear</h3>
+            <p>Xử lý phần tử trôi, ngắt trôi và các tình huống bố cục liên quan đến float.</p>
+          </article>
+          <article class="skill-card">
+            <span>03</span>
+            <h3>Bố cục responsive</h3>
+            <p>Xây dựng layout 2 cột, 3 cột bằng Media Queries, viewport và kỹ thuật responsive.</p>
+          </article>
+          <article class="skill-card">
+            <span>04</span>
+            <h3>Hiệu ứng CSS</h3>
+            <p>Tạo chuyển động với Transforms, Transitions, Filters và Animations.</p>
+          </article>
+          <article class="skill-card">
+            <span>05</span>
+            <h3>Bootstrap Grid</h3>
+            <p>Sử dụng hệ thống lưới Bootstrap và các thành phần giao diện có tính nhất quán.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="review">
+      <div class="container review-layout">
+        <div>
+          <p class="eyebrow">Reflection</p>
+          <h2>Tự đánh giá</h2>
+        </div>
+        <div class="review-content">
+          <p>
+            Qua Lab 07, tôi đã hiểu sâu hơn cách CSS điều khiển luồng tài liệu, định vị và thứ tự lớp của phần tử, cũng như vai trò của float/clear trong các bố cục truyền thống. Media Queries, viewport và hệ thống lưới Bootstrap giúp tôi chuyển layout linh hoạt giữa desktop và mobile thay vì chỉ dựa vào kích thước cố định. Các bài về transforms, transitions, filters và animations là phần hữu ích nhất vì chúng biến trạng thái tương tác thành trải nghiệm trực quan; bài positioning/z-index cũng khá khó do cần hình dung stacking context và ngữ cảnh bố cục chính xác.
+          </p>
+          <p>
+            Tôi có thể vận dụng những kỹ thuật này vào website thương mại điện tử: dựng trang danh mục sản phẩm bằng grid nhiều cột và responsive; dùng hover để nâng thẻ, đổi ảnh hoặc hiển thị nút hành động; tạo menu mobile, banner nhiều cột và các breakpoint phù hợp; đồng thời dùng animation nhẹ để hướng sự chú ý mà vẫn giữ hiệu năng và khả năng truy cập.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <p>© 2026 • Nguyễn Thị Kim Nguyên</p>
+      <a href="#top">Lên đầu trang ↑</a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,24 @@
+div.entry {
+ background-color: #FFF8DC;
+}
+
+div.entryContent {
+ background-color: #F0F8FF;
+}
+
+h1 span {
+  color: #8B0000;
+  font-size: 1.5em;
+  /* Đưa span trong tiêu đề thành phần tử khối, làm nội dung span xuống dòng mới. */
+  display: block;
+}
+
+/* Đưa các mục danh sách từ khối xuống dạng nội tuyến để nằm trên cùng một dòng. */
+li {
+  display: inline;
+}
+
+/* Đưa ảnh trong div thành phần tử khối để các ảnh được xếp theo hàng dọc. */
+div img {
+  display: block;
+}
